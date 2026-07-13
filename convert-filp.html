@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Card with Tailwind</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans p-10">
+
+    <h1 class="text-3xl font-bold mb-2">
+        Image Flip with Text
+    </h1>
+
+    <h3 class="text-lg mb-6">
+        Hover over the image below:
+    </h3>
+
+    <!-- Flip Box -->
+    <div class="group w-[300px] h-[200px] border border-gray-200 [perspective:1000px]">
+
+        <!-- Inner -->
+        <div
+            class="relative w-full h-full text-center transition-transform duration-700 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
+
+            <!-- Front -->
+            <div
+                class="absolute inset-0 [backface-visibility:hidden] bg-gray-300">
+
+                <img src="./imges/1.jpeg"
+                    alt="Paris"
+                    class="w-full h-full object-cover">
+            </div>
+
+            <!-- Back -->
+            <div
+                class="absolute inset-0 flex flex-col justify-center items-center p-4 bg-gray-700 text-white [backface-visibility:hidden] [transform:rotateY(180deg)]">
+
+                <h2 class="text-2xl font-bold mb-3">
+                    MCCCUL
+                </h2>
+
+                <p class="text-sm leading-6">
+                    একটি ন্যায়ভিত্তিক, অন্তর্ভুক্তিমূলক ও টেকসই সমাজ গঠন করা,
+                    যেখানে সকল সদস্য অর্থনৈতিকভাবে স্বাবলম্বী, সামাজিকভাবে
+                    ক্ষমতায়িত এবং মর্যাদাপূর্ণ জীবনযাপন করতে সক্ষম হবে।
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
