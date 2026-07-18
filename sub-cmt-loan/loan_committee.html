@@ -1,37 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<title>Right to Left Image Alignment</title>
+    <meta charset="UTF-8">
+    <title>Right to Left Image Alignment</title>
 
-<style>
-.image-container{
-    display: flex;
-    justify-content: center;   /* মাঝখানে */
-    flex-direction: row-reverse; /* ডান থেকে বামে */
-    gap: 15px;
-    margin-top: 50px;
-}
+    <style>
+        .image-container {
+            display: flex;
+            justify-content: center;
+            /* মাঝখানে */
+            flex-direction: row-reverse;
+            /* ডান থেকে বামে */
+            gap: 15px;
+            margin-top: 50px;
+        }
 
-.image-container img{
-    width:120px;
-    height:120px;
-    border-radius:10px;
-    object-fit:cover;
-}
-</style>
+        .image-container img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
 
 </head>
+
 <body>
 
-<div class="image-container">
-    <img src="../sub-cmt-loan/6.jpeg">
-    <img src="../sub-cmt-loan/5.jpeg">
-    <img src="../sub-cmt-loan/4.jpeg">
-    <img src="../sub-cmt-loan/3.jpeg">
-    <img src="../sub-cmt-loan/2.jpeg">
-    <img src="../sub-cmt-loan/1.jpeg">
-</div>
+    <div class="image-container flex">
+        <div>
+            <h5>আভ্যন্তরীন নিরীক্ষা কমিটি</h5>
+
+            <img src="../sub-cmt-loan/6.jpeg">
+            <img src="../sub-cmt-loan/5.jpeg">
+            <img src="../sub-cmt-loan/4.jpeg">
+        </div>
+
+        <div>
+            <h5>ঋণদান কমিটি</h5>
+            <img src="../sub-cmt-loan/3.jpeg">
+            <img src="../sub-cmt-loan/2.jpeg">
+            <img src="../sub-cmt-loan/1.jpeg">
+        </div>
+    </div>
 
 </body>
+
 </html>
